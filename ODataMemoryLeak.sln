@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ODataMemoryLeak", "ODataMemoryLeak\ODataMemoryLeak.csproj", "{EC048C0B-55D1-443D-BEC5-3B0A56DE1BAF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ExampleODataApi", "ExampleODataApi\ExampleODataApi.csproj", "{A3A1760A-481D-4FD8-A27A-62452299C385}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EC048C0B-55D1-443D-BEC5-3B0A56DE1BAF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EC048C0B-55D1-443D-BEC5-3B0A56DE1BAF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EC048C0B-55D1-443D-BEC5-3B0A56DE1BAF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EC048C0B-55D1-443D-BEC5-3B0A56DE1BAF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A3A1760A-481D-4FD8-A27A-62452299C385}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A3A1760A-481D-4FD8-A27A-62452299C385}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A3A1760A-481D-4FD8-A27A-62452299C385}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A3A1760A-481D-4FD8-A27A-62452299C385}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

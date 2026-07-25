@@ -1,4 +1,3 @@
-
 using ODataMemoryLeak;
 
 var ct = new CancellationTokenSource().Token;
